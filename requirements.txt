@@ -1,0 +1,20 @@
+# Probado con Python 3.14.7 en Windows.
+# Las versiones fijas son las usadas para generar los resultados del trabajo.
+# Si usas otra version de Python y alguna no se instala, relaja la version (por ejemplo, pandas>=2.3).
+
+# Procesamiento de datos
+pandas==2.3.3
+numpy==2.5.4
+pyarrow==26.0.1        # escritura y lectura de Parquet (el notebook 1 escribe con pyarrow directamente)
+openpyxl==3.1.5        # el notebook 2 exporta rfn/agg/dashboard_f1.xlsx
+
+# Analisis y graficos
+scipy==1.18.1
+matplotlib==3.11.2
+
+# Descarga de datos (init.py). Desde octubre de 2026 requiere iniciar sesion con una cuenta F1TV,
+# por eso se exige 3.9.0 o posterior.
+fastf1>=3.9.0
+
+# Para ejecutar los notebooks (VS Code o Jupyter)
+ipykernel==7.4.0

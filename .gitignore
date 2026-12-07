@@ -1,0 +1,15 @@
+# Datos generados: pesan cientos de MB y GitHub rechaza archivos de mas de 100 MB.
+# Se regeneran con init.py y los notebooks (ver README.md).
+lnd/
+rfn/
+cache_folder/
+
+# Archivos generados por el notebook 1
+docs/
+
+# Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
